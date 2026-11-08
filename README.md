@@ -1,6 +1,6 @@
 # Hi 👋, I'm Avi Khunt
 
-🎓 Computer Science @ California State University, Long Beach (GPA: 3.8)  
+🎓 Computer Science @ California State University, Long Beach (GPA: 3.6)  
 💻 Software Engineer | AI • Cloud • Full-Stack  
 🏦 Former SWE Intern @ Capital One
 
@@ -25,25 +25,30 @@ I'm a Computer Science student with hands-on experience building **production-gr
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 ---
 
-### **Frontend & Frameworks**
+### **Frameworks**
 
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-FF6F00?style=for-the-badge)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
 
 ---
 
@@ -52,9 +57,10 @@ I'm a Computer Science student with hands-on experience building **production-gr
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ---
@@ -62,6 +68,7 @@ I'm a Computer Science student with hands-on experience building **production-gr
 ### **Databases**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
@@ -69,11 +76,14 @@ I'm a Computer Science student with hands-on experience building **production-gr
 
 ### **AI/ML & Tools**
 
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C1C1C?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -83,45 +93,51 @@ I'm a Computer Science student with hands-on experience building **production-gr
 ## 💼 Experience
 
 ### 🏦 Software Engineer Intern — Capital One
-**May 2025 – Aug 2025**
+**May 2026 – Aug 2026** · San Francisco, CA
 
-- Designed RESTful APIs using Java (Spring Boot) and PostgreSQL for internal financial systems
-- Reduced API response latency by **35%** through SQL optimization and Redis caching
-- Built automated validation pipelines, reducing manual review errors by **25%**
-- Implemented OAuth 2.0 and RBAC for secure service-to-service authentication
-- Increased test coverage from 60% to **90%** using JUnit and Mockito
+- Designed and built RESTful APIs in Java (Spring Boot) with PostgreSQL for internal financial systems, deployed on AWS through CI/CD pipelines
+- Reduced API response latency by **35%** through SQL query optimization, indexing, and Redis caching
+- Automated business-rule validation across payment workflows, cutting errors reaching manual review by **25%**
+- Secured service-to-service API access with OAuth 2.0 and RBAC to protect sensitive financial data
+- Raised unit/integration test coverage from 60% to **90%** with JUnit and Mockito, catching regressions early
+- Gathered requirements with product managers and business stakeholders in Agile/Scrum sprints; reviewed teammates' pull requests
 
 ---
 
 ### 🧠 Software Engineer Fellow — Headstarter AI
-**May 2024 – Aug 2024**
+**May 2025 – Aug 2025** · Remote
 
-- Built **5 production-grade AI applications** using Next.js, OpenAI, Pinecone, and Stripe
-- Architected a custom RAG pipeline, improving response relevance by **40%**
-- Engineered a monetized AI SaaS platform with Stripe subscriptions and usage-based billing
-- Optimized API latency from 3s to **sub-second** response times
+- Shipped **2 full-stack AI applications** with Next.js, OpenAI, Pinecone, and Stripe, serving **200+ users**
+- Built a RAG pipeline with OpenAI embeddings and Pinecone vector search to reduce LLM hallucinations
+- Developed an AI SaaS app with Stripe subscriptions, usage-based billing, and user authentication
+- Cut response time from 3s to **under 1s** via caching, indexing, and frontend virtualization
 
 ---
 
 ### 📚 Instructional Student Assistant — CSULB
-**Feb 2024 – Present**
+**Feb 2025 – Present** · Long Beach, CA
 
-- Led tutoring sessions for **50+ students** on data structures, algorithms, and best practices
-- Created automated grading scripts, reducing evaluation time by **40%** for 150+ students/semester
+- Tutor **50+ students** on Data Structures (trees, graphs, heaps) and Algorithms (sorting, dynamic programming) in Python and Java
+- Built Python grading scripts and test harnesses that cut grading time by **40%** for 150+ students per semester
 
 ---
 
 ## 🚀 Featured Projects
 
+### 📈 Service Reliability Monitor
+**Apr 2026** · *Python, Docker, Kubernetes, Prometheus, Grafana*
+- Built a Python health-monitoring service on Linux, containerized with Docker and deployed as replicated Kubernetes services with health checks and load balancing
+- Tracked latency and availability in Prometheus/Grafana; tested container failures and wrote recovery runbooks
+
 ### 🏦 BeachBank — Full-Stack Banking Application
-- Next.js 14, TypeScript, Appwrite, Plaid, Dwolla
-- PostgreSQL architecture with real-time balance syncing and secure fund transfers
-- Scalable transaction workflows with real-time reconciliation
+**Nov 2025** · *Next.js, TypeScript, Appwrite, PostgreSQL, Plaid, Dwolla*
+- Built a multi-bank platform with Next.js 14, TypeScript, and Appwrite, using Plaid and Dwolla for real-time balance syncing and fund transfers
+- Designed the PostgreSQL schema and transaction workflows for concurrent operations and balance reconciliation
 
 ### 🤖 Rate My Professor AI
-- React, Next.js, Tailwind, Gemini API
-- Pinecone-powered semantic search with vector embeddings
-- Handled **100+ req/min** with optimized query accuracy by **40%**
+**Jan 2025** · *React, Next.js, Pinecone, Hugging Face, Gemini API*
+- Built a professor-review Q&A app with React and Next.js that answers student questions using the Gemini API
+- Indexed Hugging Face review embeddings in Pinecone for semantic search to ground Gemini's answers
 
 ---
 
@@ -135,6 +151,5 @@ I'm a Computer Science student with hands-on experience building **production-gr
 
 - 💼 LinkedIn: [linkedin.com/in/avikhunt](https://linkedin.com/in/avikhunt)
 - 📧 Email: [avikhunt61@gmail.com](mailto:avikhunt61@gmail.com)
-- 📞 Phone: (562)-620-0649
+- 📞 Phone: (562) 620-0649
 - 📍 Long Beach, CA
-
