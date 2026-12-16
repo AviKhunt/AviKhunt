@@ -125,7 +125,7 @@ I'm a Computer Science student with hands-on experience building **production-gr
 ## 🚀 Featured Projects
 
 ### 📈 Service Reliability Monitor
-**Dec 2026** · *Python, Docker, Kubernetes, Prometheus, Grafana*
+**Dec 2026** · *Python, Docker, Kubernetes, Prometheus, Grafana*  
 [**Live site**](https://service-reliability-monitor.vercel.app) · [**Code**](https://github.com/AviKhunt/service-reliability-monitor)
 
 [![A harbor at night with six ships, one for each service, and a lighthouse that shines on one of them](https://raw.githubusercontent.com/AviKhunt/service-reliability-monitor/main/docs/images/harbor.png)](https://service-reliability-monitor.vercel.app)
