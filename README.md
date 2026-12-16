@@ -125,9 +125,13 @@ I'm a Computer Science student with hands-on experience building **production-gr
 ## 🚀 Featured Projects
 
 ### 📈 Service Reliability Monitor
-**Apr 2026** · *Python, Docker, Kubernetes, Prometheus, Grafana*
-- Built a Python health-monitoring service on Linux, containerized with Docker and deployed as replicated Kubernetes services with health checks and load balancing
-- Tracked latency and availability in Prometheus/Grafana; tested container failures and wrote recovery runbooks
+**Dec 2026** · *Python, Docker, Kubernetes, Prometheus, Grafana*
+[**Live site**](https://service-reliability-monitor.vercel.app) · [**Code**](https://github.com/AviKhunt/service-reliability-monitor)
+
+[![A harbor at night with six ships, one for each service, and a lighthouse that shines on one of them](https://raw.githubusercontent.com/AviKhunt/service-reliability-monitor/main/docs/images/harbor.png)](https://service-reliability-monitor.vercel.app)
+
+- Kept pod crash recovery under **8s** by deploying a Python health-monitoring service with Docker on Linux as 3 load-balanced Kubernetes replicas with health checks; tracked latency and availability in Prometheus/Grafana
+- Cut frozen-process recovery by **42%** (48s to 28s) by running 8 failure drills and tuning probes; wrote 9 runbooks
 
 ### 🏦 BeachBank — Full-Stack Banking Application
 **Nov 2025** · *Next.js, TypeScript, Appwrite, PostgreSQL, Plaid, Dwolla*
