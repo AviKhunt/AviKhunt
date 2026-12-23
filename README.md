@@ -95,7 +95,7 @@ I'm a Computer Science student with hands-on experience building **production-gr
 ### 🏦 Software Engineer Intern — Capital One
 **May 2026 – Aug 2026** · San Francisco, CA
 
-- Designed and built RESTful APIs in Java (Spring Boot) with PostgreSQL for internal financial systems, deployed on AWS through CI/CD pipelines
+- Extended production RESTful APIs for card disputes and refunds in Java (Spring Boot), backed by PostgreSQL and deployed to AWS through CI/CD pipelines
 - Reduced API response latency by **35%** through SQL query optimization, indexing, and Redis caching
 - Automated business-rule validation across payment workflows, cutting errors reaching manual review by **25%**
 - Secured service-to-service API access with OAuth 2.0 and RBAC to protect sensitive financial data
@@ -115,10 +115,10 @@ I'm a Computer Science student with hands-on experience building **production-gr
 ---
 
 ### 📚 Instructional Student Assistant — CSULB
-**Feb 2025 – Present** · Long Beach, CA
+**Feb 2025 – Dec 2026** · Long Beach, CA
 
 - Tutor **50+ students** on Data Structures (trees, graphs, heaps) and Algorithms (sorting, dynamic programming) in Python and Java
-- Built Python grading scripts and test harnesses that cut grading time by **40%** for 150+ students per semester
+- Built Python grading scripts and test harnesses that cut grading time by **30%** for 150+ students per semester
 
 ---
 
